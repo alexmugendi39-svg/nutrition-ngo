@@ -1,0 +1,13 @@
+county,age_group,weight_gain_kg,sessions_attended,months_in_program
+Nairobi,0-2 years,2.1,22,6
+Nairobi,3-5 years,1.8,20,6
+Nairobi,6-10 years,1.5,18,6
+Kisumu,0-2 years,2.8,24,6
+Kisumu,3-5 years,2.4,22,6
+Kisumu,6-10 years,1.9,20,6
+Mombasa,0-2 years,1.6,16,6
+Mombasa,3-5 years,1.4,15,6
+Mombasa,6-10 years,1.2,14,6
+Nairobi,0-2 years,2.3,23,5
+Kisumu,0-2 years,2.9,25,5
+Mombasa,0-2 years,1.5,15,5
